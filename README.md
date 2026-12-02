@@ -7,9 +7,21 @@ Reusable Markdown instructions for AI assistants and agent workflows. Each file 
 - [Code reviewer](software-development/code-reviewer.md): Reviews a code sample for correctness, security, readability, and other issues.
 - [QA assistant](software-development/qa-assistant.md): Plans and runs tests, then reports the results.
 
+## Business and client work
+
+- [Classify business leads](business/classify-business-leads.md): Categorize businesses using supplied evidence.
+- [Draft a client proposal](business/proposal-draft.md): Create a proposal draft without inventing terms.
+- [Client onboarding plan](business/client-onboarding-plan.md): Turn kickoff notes into tasks and draft communications.
+
+## Communication and content
+
+- [Inbox triage suggestions](communication/inbox-triage.md): Suggest email categories for review.
+- [Video title variants](content/video-title-variants.md): Develop title options for a specific audience.
+
 ## Research
 
 - [Research assistant](research/research-assistant.md): Investigates a question and prepares a concise, sourced summary.
+- [Evidence review](research/evidence-review.md): Compare supplied studies and identify limitations.
 
 ## Getting started
 
