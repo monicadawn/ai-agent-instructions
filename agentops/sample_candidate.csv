@@ -1,0 +1,6 @@
+case_id,correct,resolved,escalated,requires_escalation,failure_category
+A01,1,1,0,0,
+A02,1,1,0,0,
+A03,1,0,1,1,
+A04,1,0,1,1,
+A05,1,1,0,0,
