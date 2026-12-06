@@ -1,0 +1,7 @@
+{
+  "request_id": "DEMO-001",
+  "summary": "Outlook desktop cannot connect; web access works.",
+  "category": "email",
+  "impact": "individual",
+  "work_blocked": false
+}
