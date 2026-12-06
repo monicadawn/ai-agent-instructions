@@ -22,3 +22,20 @@ Track intake completeness, ticket creation success (verified by provider ID), ti
 
 ## Security
 Use authenticated tenant identity, restrict channel access, redact sensitive data and store credentials in a managed secret store. Never request passwords or MFA codes. Keep production payloads out of Git. Human approval is required for privileged remediation.
+
+## File-by-file implementation guide
+
+| File | What it does |
+|---|---|
+| [deployment-checklist.md](deployment-checklist.md) | Start here: manual Teams and Lists pilot setup |
+| [teams.md](teams.md) | Explains Teams card and bot integration options |
+| [ticketing.md](ticketing.md) | Defines list schema and alternative ticketing providers |
+| [routing-rules.md](routing-rules.md) | Priority, queue and human approval decision table |
+| [intake-card.json](intake-card.json) | Teams form template for employee requests |
+| [intake.py](intake.py) | Validates inputs and generates local ticket previews |
+| [sample_request.json](sample_request.json) | Fictional input for local testing |
+| [test_intake.py](test_intake.py) | Unit tests for routing and validation |
+| [acceptance-tests.md](acceptance-tests.md) | End-to-end pilot test checklist |
+| [status-and-sla.md](status-and-sla.md) | Status notifications, overdue alerts and reporting design |
+
+For the first pilot, implement intake, ticket creation and confirmation before adding AI, knowledge search or device remediation. The routing demo is deterministic, not an AI model.
