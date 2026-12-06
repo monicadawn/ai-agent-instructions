@@ -41,3 +41,13 @@ Use authenticated tenant identity, restrict channel access, redact sensitive dat
 | [status-and-sla.md](status-and-sla.md) | Status notifications, overdue alerts and reporting design |
 
 For the first pilot, implement intake, ticket creation and confirmation before adding AI, knowledge search or device remediation. The routing demo is deterministic, not an AI model.
+
+## Technician assignments and management
+
+- [Assignment workflow](assignment-workflow.md): skill-based dispatch, availability, workload and ownership.
+- [assign.py](assign.py): local assignment recommendation; run with [sample_assignment.json](sample_assignment.json).
+- [test_assign.py](test_assign.py): five assignment unit tests.
+- [Planner integration](planner-integration.md): optional task board synchronized from the authoritative ticket list.
+- [Manager views](manager-views.md): unassigned, overdue, critical and technician-specific queues.
+
+Start with manual assignment, then pilot automatic recommendations before enabling writes. All examples are fictional.
