@@ -13,6 +13,9 @@ Reusable Markdown instructions for AI assistants and agent workflows. Each file 
 
 ## Business and client work
 
+- [IT help desk agent](business/it-helpdesk-agent.md): Troubleshoot and escalate employee support requests.
+- [Invoice review agent](business/invoice-review-agent.md): Identify accounting exceptions for human review.
+
 - [Classify business leads](business/classify-business-leads.md): Categorize businesses using supplied evidence.
 - [Draft a client proposal](business/proposal-draft.md): Create a proposal draft without inventing terms.
 - [Client onboarding plan](business/client-onboarding-plan.md): Turn kickoff notes into tasks and draft communications.
