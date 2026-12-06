@@ -36,6 +36,8 @@ Use authenticated tenant identity, restrict channel access, redact sensitive dat
 | [sample_request.json](sample_request.json) | Fictional input for local testing |
 | [test_intake.py](test_intake.py) | Unit tests for routing and validation |
 | [acceptance-tests.md](acceptance-tests.md) | End-to-end pilot test checklist |
+| [list-schema.csv](list-schema.csv) | Column reference for manually creating the Microsoft List; not an importable schema |
+| [knowledge-base.md](knowledge-base.md) | SharePoint knowledge governance and optional AI self-service |
 | [status-and-sla.md](status-and-sla.md) | Status notifications, overdue alerts and reporting design |
 
 For the first pilot, implement intake, ticket creation and confirmation before adding AI, knowledge search or device remediation. The routing demo is deterministic, not an AI model.
