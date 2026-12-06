@@ -2,6 +2,10 @@
 
 Reusable Markdown instructions for AI assistants and agent workflows. Each file explains its purpose and use near the beginning. These are instructions to adapt for your platform, not independent applications.
 
+## Agent operations and evaluation
+
+- [AgentOps quality evaluation toolkit](agentops/README.md): Measure human-reviewed agent accuracy, autonomous resolution, escalation and failure categories using fictional sample data and Python tests.
+
 ## Software development
 
 - [Code reviewer](software-development/code-reviewer.md): Reviews a code sample for correctness, security, readability, and other issues.
