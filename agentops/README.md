@@ -25,3 +25,18 @@ python -m unittest -v
 No plugins or credentials are needed for the starter. For a future live agent, use an approved read-only knowledge connector (SharePoint, Notion or Google Drive), a ticketing connector (Jira or Zendesk), and a model API such as OpenAI or Anthropic. Availability and permissions depend on the platform. Keep credentials in environment variables or a secret manager; use least privilege and require human approval for external writes. Record model and prompt versions, latency and token cost in a separate run log. Never publish real customer records.
 
 See [review instructions](review-instructions.md) for a reusable reviewer prompt and improvement process.
+
+## Performance dashboard
+
+Run `python dashboard.py sample.csv report.html` and open report.html in a browser. No web server or external JavaScript is needed. Choose a new output filename if the report already exists. Generated reports are ignored by Git.
+
+The fictional sample produces 5 reviewed cases, 60% accuracy, 40% verified autonomous resolution, 20% escalation and 1 missed mandatory escalation. The sample therefore fails the mandatory escalation release gate. These numbers are illustrative, not measured production outcomes.
+
+## Further reading
+
+- [Operations playbook](operations-playbook.md): roles, weekly review and release criteria.
+- [Integration guide](integrations.md): optional systems, data flow and permissions.
+
+## Limitations
+
+The dashboard summarizes reviewer labels; it cannot independently verify model correctness. No live model, ticketing or knowledge-base connection is implemented. Cost and latency tracking remain future work.
