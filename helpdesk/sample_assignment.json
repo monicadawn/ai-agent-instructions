@@ -1,0 +1,46 @@
+{
+  "ticket": {
+    "category": "email",
+    "queue": "it-support"
+  },
+  "technicians": [
+    {
+      "id": "tech-a",
+      "available": true,
+      "queues": [
+        "it-support"
+      ],
+      "skills": [
+        "email",
+        "device"
+      ],
+      "open_tickets": 4,
+      "capacity": 8
+    },
+    {
+      "id": "tech-b",
+      "available": true,
+      "queues": [
+        "it-support"
+      ],
+      "skills": [
+        "email",
+        "network"
+      ],
+      "open_tickets": 1,
+      "capacity": 5
+    },
+    {
+      "id": "tech-c",
+      "available": false,
+      "queues": [
+        "it-support"
+      ],
+      "skills": [
+        "email"
+      ],
+      "open_tickets": 0,
+      "capacity": 5
+    }
+  ]
+}
