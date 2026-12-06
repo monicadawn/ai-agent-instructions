@@ -11,6 +11,10 @@ Reusable Markdown instructions for AI assistants and agent workflows. Each file 
 - [Code reviewer](software-development/code-reviewer.md): Reviews a code sample for correctness, security, readability, and other issues.
 - [QA assistant](software-development/qa-assistant.md): Plans and runs tests, then reports the results.
 
+## IT service delivery
+
+- [Microsoft Teams IT help desk](helpdesk/README.md): Local ticket intake and routing demo, Teams adaptive card, and Microsoft Lists/Jira/Zendesk integration guides.
+
 ## Business and client work
 
 - [IT help desk agent](business/it-helpdesk-agent.md): Troubleshoot and escalate employee support requests.
