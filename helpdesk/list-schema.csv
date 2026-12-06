@@ -1,0 +1,15 @@
+Column,Type,Required,Notes
+RequestId,Single line text,Yes,Enforce unique values
+Title,Single line text,Yes,Use built-in Title
+Category,Choice,Yes,access email device network software security other
+Priority,Choice,Yes,P1 P2 P3
+Queue,Choice,Yes,it-support security
+Status,Choice,Yes,New Assigned In progress Resolved Closed
+AssignedTo,Person,No,Authorized support owner
+Requester,Person,Yes,Authenticated responder
+HumanReviewRequired,Yes/No,Yes,Default No
+DueAt,Date and time,No,Approved target
+FirstResponseAt,Date and time,No,Actual first response
+ResolvedAt,Date and time,No,Actual resolution
+ResolutionNotes,Multiple lines text,No,Required by closure workflow
+LastNotifiedStatus,Single line text,No,Notification loop guard
