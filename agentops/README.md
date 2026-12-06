@@ -40,3 +40,7 @@ The fictional sample produces 5 reviewed cases, 60% accuracy, 40% verified auton
 ## Limitations
 
 The dashboard summarizes reviewer labels; it cannot independently verify model correctness. No live model, ticketing or knowledge-base connection is implemented. Cost and latency tracking remain future work.
+
+## Regression testing
+
+Compare a baseline and candidate using `python regression.py sample.csv sample_candidate.csv`. See the [regression guide](regression-guide.md) for release gates, example results and improvement tickets.
