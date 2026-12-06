@@ -1,0 +1,102 @@
+{
+  "type": "AdaptiveCard",
+  "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+  "version": "1.3",
+  "body": [
+    {
+      "type": "TextBlock",
+      "text": "IT help desk request",
+      "weight": "Bolder",
+      "size": "Medium"
+    },
+    {
+      "type": "TextBlock",
+      "text": "Do not include passwords, MFA codes or confidential records.",
+      "wrap": true
+    },
+    {
+      "type": "Input.Text",
+      "id": "summary",
+      "label": "Describe the issue",
+      "isRequired": true,
+      "errorMessage": "Enter a summary",
+      "maxLength": 500,
+      "isMultiline": true
+    },
+    {
+      "type": "Input.ChoiceSet",
+      "id": "category",
+      "label": "Category",
+      "isRequired": true,
+      "errorMessage": "Select a category",
+      "choices": [
+        {
+          "title": "access",
+          "value": "access"
+        },
+        {
+          "title": "email",
+          "value": "email"
+        },
+        {
+          "title": "device",
+          "value": "device"
+        },
+        {
+          "title": "network",
+          "value": "network"
+        },
+        {
+          "title": "software",
+          "value": "software"
+        },
+        {
+          "title": "security",
+          "value": "security"
+        },
+        {
+          "title": "other",
+          "value": "other"
+        }
+      ]
+    },
+    {
+      "type": "Input.ChoiceSet",
+      "id": "impact",
+      "label": "Who is affected?",
+      "isRequired": true,
+      "errorMessage": "Select impact",
+      "choices": [
+        {
+          "title": "individual",
+          "value": "individual"
+        },
+        {
+          "title": "team",
+          "value": "team"
+        },
+        {
+          "title": "organization",
+          "value": "organization"
+        }
+      ]
+    },
+    {
+      "type": "Input.Toggle",
+      "id": "work_blocked",
+      "title": "Work is blocked",
+      "valueOn": "true",
+      "valueOff": "false",
+      "value": "false"
+    }
+  ],
+  "actions": [
+    {
+      "type": "Action.Submit",
+      "title": "Submit request",
+      "data": {
+        "action": "helpdesk_intake"
+      }
+    }
+  ]
+}
